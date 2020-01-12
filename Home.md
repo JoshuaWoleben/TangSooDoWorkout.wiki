@@ -29,6 +29,7 @@ The running workouts and flashcards screens are where the actual workouts take p
 Known bugs:
 * In the timed and custom workouts, the speech is too fast and the flashcards can't keep up.
 * The Korean mode requires you to manually install Korean languages to work.
+* The app was developed on a Galaxy S10+. If the buttons run off-screen, let Joshua know and he'll repackage the layouts.
 
 Disclaimer:
 
